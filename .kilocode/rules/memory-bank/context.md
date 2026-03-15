@@ -1,87 +1,78 @@
-# Active Context: Next.js Starter Template
+# Active Context: Jomwami Contractors Web App
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**Project Status**: ✅ Complete - Full construction materials & services platform
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+A cross-platform PWA for Jomwami Contractors - a construction company (since 2019) that sells construction materials and offers construction services including swimming pools, hotels, roads, and big buildings.
 
 ## Recently Completed
 
-- [x] Base Next.js 16 setup with App Router
-- [x] TypeScript configuration with strict mode
-- [x] Tailwind CSS 4 integration
-- [x] ESLint configuration
-- [x] Memory bank documentation
-- [x] Recipe system for common features
+- [x] Complete Next.js PWA application
+- [x] Home page with hero, categories, featured products, services
+- [x] Materials catalog with 40+ products across 10 categories
+- [x] Services page with 6 service categories
+- [x] Shopping cart with localStorage persistence
+- [x] Order checkout via WhatsApp integration
+- [x] Quote request form
+- [x] Order tracking page
+- [x] Admin dashboard for order management
+- [x] Contact page with WhatsApp integration
+- [x] Mobile-responsive design with bottom navigation
+- [x] Floating WhatsApp button on all pages
+- [x] Blue color scheme (no pink)
+- [x] Animations (fadeInUp, bounce, etc.)
+- [x] PWA manifest for installation
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
-| `src/app/layout.tsx` | Root layout | ✅ Ready |
-| `src/app/globals.css` | Global styles | ✅ Ready |
-| `.kilocode/` | AI context & recipes | ✅ Ready |
+| `src/app/page.tsx` | Home page | ✅ |
+| `src/app/materials/page.tsx` | Products catalog | ✅ |
+| `src/app/services/page.tsx` | Construction services | ✅ |
+| `src/app/cart/page.tsx` | Shopping cart & checkout | ✅ |
+| `src/app/quote/page.tsx` | Quote request form | ✅ |
+| `src/app/track/page.tsx` | Order tracking | ✅ |
+| `src/app/contact/page.tsx` | Contact info | ✅ |
+| `src/app/admin/page.tsx` | Owner dashboard | ✅ |
+| `src/lib/data.ts` | Products & services data | ✅ |
+| `src/lib/cart-context.tsx` | Cart state management | ✅ |
+| `public/manifest.json` | PWA manifest | ✅ |
 
-## Current Focus
+## Company Details
 
-The template is ready. Next steps depend on user requirements:
+- **Email**: jomwami@yahoo.com
+- **Phone**: 0707063929
+- **WhatsApp**: 0707063929
+- **TikTok**: @jomwami contractors
+- **Since**: 2019
 
-1. What type of application to build
-2. What features are needed
-3. Design/branding preferences
+## Features Implemented
 
-## Quick Start Guide
-
-### To add a new page:
-
-Create a file at `src/app/[route]/page.tsx`:
-```tsx
-export default function NewPage() {
-  return <div>New page content</div>;
-}
-```
-
-### To add components:
-
-Create `src/components/` directory and add components:
-```tsx
-// src/components/ui/Button.tsx
-export function Button({ children }: { children: React.ReactNode }) {
-  return <button className="px-4 py-2 bg-blue-600 text-white rounded">{children}</button>;
-}
-```
-
-### To add a database:
-
-Follow `.kilocode/recipes/add-database.md`
-
-### To add API routes:
-
-Create `src/app/api/[route]/route.ts`:
-```tsx
-import { NextResponse } from "next/server";
-
-export async function GET() {
-  return NextResponse.json({ message: "Hello" });
-}
-```
-
-## Available Recipes
-
-| Recipe | File | Use Case |
-|--------|------|----------|
-| Add Database | `.kilocode/recipes/add-database.md` | Data persistence with Drizzle + SQLite |
-
-## Pending Improvements
-
-- [ ] Add more recipes (auth, email, etc.)
-- [ ] Add example components
-- [ ] Add testing setup recipe
+1. **Materials Ordering**: 40+ products across 10 categories (Cement, Steel, Bricks, Roofing, Timber, Paint, Electrical, Plumbing, Hardware, Insulation)
+2. **Services**: Residential, Commercial, Big Projects (Hotels), Swimming Pools, Roads, Roofing Services
+3. **WhatsApp Integration**: Orders and quotes sent via WhatsApp
+4. **Order Tracking**: Customers can track orders by ID
+5. **Admin Dashboard**: Owner can view and update order status
+6. **Responsive**: Works on mobile, tablet, and desktop
 
 ## Session History
 
 | Date | Changes |
 |------|---------|
-| Initial | Template created with base setup |
+| Initial | Built complete Jomwami Contractors web app |
+
+## Running the App
+
+```bash
+bun run dev   # Development server
+bun run build # Production build
+bun run lint  # Code quality
+bun typecheck # Type checking
+```
+
+## Admin Access
+
+- URL: /admin
+- Password: jomwami2024 (change in production)
